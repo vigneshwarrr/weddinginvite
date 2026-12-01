@@ -391,15 +391,13 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
       </div>
       <!-- Scene B: hands above, names in the middle (appears after the mantra fades) -->
       <div class="b">
-        <!-- "Shubh Vivah" calligraphy picture, above the hands -->
-        <div class="shubh" aria-hidden="true"><img data-src="Images/Subhvivah.png" alt=""></div>
         <div class="hands" aria-hidden="true">
           <img class="hand hl" data-src="Images/left_hand.png" alt="">
           <img class="hand hr" data-src="Images/right_hand.png" alt="">
         </div>
         <div class="title">
           <!-- <p class="hd" id="hd">Wedding Invitation<br>Of</p> -->
-          <p class="names" lang="hi"><span class="nm nm1">स्निग्धा</span><span class="nm nm2 amp">संग</span><span class="nm nm3">विग्नेश्वर</span></p>
+          <p class="names" lang="hi"><span class="nm nm1">Vigneshwar</span><span class="nm nm2 amp">weds</span><span class="nm nm3">Snigdha</span></p>
         </div>
       </div>
     </section>
@@ -408,14 +406,15 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
         <!-- ---------- Page 1: names, date, venue ---------- -->
         <section class="blk sd" id="sd" >
           <p class="dt gn" style="--i:1" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+          <p class="dt nmx" style="--i:7"><span class="nmt" id="sdn2">Vigneshwar</span></p>
           <p class="dt inv" style="--i:2">With the blessings of the Almighty and our beloved elders, we cordially invite you to celebrate the auspicious wedding of</p>
-          <p class="dt nmx" style="--i:3"><span class="nmt" id="sdn1">Snigdha</span></p>
-          <p class="dt par" style="--i:4">D/o Mrs. Anita Anjali &amp; Mr. Raj Kumar</p>
-          <p class="dt loc" style="--i:5">Bokaro Steel City, Jharkhand</p>          <!-- NEW: bride's hometown -->
-          <p class="dt lk" style="--i:6">with</p>
           <p class="dt nmx" style="--i:7"><span class="nmt" id="sdn2">Vigneshwar</span></p>
           <p class="dt par" style="--i:8">S/o Mrs. Sasikala Mohan &amp; Mr. Mohan M</p>
           <p class="dt loc" style="--i:9">Chennai, Tamil Nadu</p>                    <!-- NEW: groom's hometown -->
+          <p class="dt lk" style="--i:6">with</p>
+          <p class="dt nmx" style="--i:3"><span class="nmt" id="sdn1">Snigdha</span></p>
+          <p class="dt par" style="--i:4">D/o Mrs. Anita Anjali &amp; Mr. Raj Kumar</p>
+          <p class="dt loc" style="--i:5">Bokaro Steel City, Jharkhand</p>          <!-- NEW: bride's hometown -->
           <p class="dt lk" style="--i:10">on</p>
           <p class="dt when" style="--i:11" id="sd-date"></p>
           <p class="dt tm" style="--i:12" id="sd-time"></p>
@@ -440,7 +439,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
         <section class="blk so" id="so">
           <p class="dt inv" style="--i:1">Two families, two hearts, and one beautiful beginning. We request the honour of your presence as we celebrate this joyous union.<br>Your presence and blessings will make it complete.</p><br><br>
           <p class="dt lk" style="--i:2">With best compliments from</p>
-          <p class="dt when" style="--i:3">Anita Anjali &amp; Raj Kumar</p>
+          <p class="dt when" style="--i:3">Sasikala Mohan &amp; Mohan</p>
           <p class="dt par" style="--i:4">and family</p>
           <p class="dt inv" style="--i:5;margin-top:1rem">Contact:</p>
           <div class="dt" style="--i:6" id="contacts"></div>
@@ -494,9 +493,9 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
 
   /* ---- A4. Phone numbers shown on the last page (numbers only, no names) ---- */
   var CONTACTS=[
-    '+91 6201381092',
-    '+91 6203063190',
-    '+91 6205343766'     // <- replace with the third number
+    '+91 9840365159',
+    '+91 7010418320',
+    '+91 8438285916'// <- replace with the third number
   ];
 
   /* ---- A8. RELATIVES PAGE (the last page, after the contacts) ----------------------------
@@ -515,11 +514,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
         With Love From: Name1, Name2                                                    */
   var RELATIVES_TITLE='With love from our family';
   var RELATIVES=[
-    'Grandparents: Shri S.R. Mahto, Smt. Sumitra Devi, Shri N.K. Prasad, Smt. Jayanti Devi',
-    'Siblings: Smriti, Apparna',
-    'Uncles & Aunts: Mr. Ramesh, Mrs. Meenakshi, Mr. Gyani, Mrs. Reeta, Mr. Aakash, Mrs. Anuradha, Mr.Pramod, Mrs. Sarita, Mr. Mukteshwar, Mrs. Rekha, Mr. Kapil, Mrs. Sandhya, Mr.Ashish, Mrs. Jaya',
-    'Cousins: Anshul, Anshita, Aryaveer, Aditya, Reyansh, Atharv, Arvik, Unnati',
-  ];
+    'Mr. M. Thiagarajan - Mrs. T. Parameswari, Mr. M. Thirunavukkarasu, Mr. R. Gunasekar - Mrs. Lakshmi Bai'];
 
   /* ---- A5. BACKGROUNDS (your own images!) ----------------------------
      Put an image path or URL between the quotes, e.g.  sd:'images/bg1.jpg'
