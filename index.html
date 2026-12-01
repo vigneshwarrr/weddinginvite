@@ -6,7 +6,7 @@
 <title>Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Devanagari:wght@500;600&family=Amita:wght@400;700&family=Kavivanar&display=swap" rel="stylesheet" id="gfonts" media="print" onload="this.media='all'">   <!-- loads without blocking the first paint -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Amita:wght@400;700&family=Kavivanar&family=Fleur+De+Leah&display=swap" rel="stylesheet" id="gfonts" media="print" onload="this.media='all'">   <!-- loads without blocking the first paint -->
 <!-- Start downloading the envelope pictures straight away (everything else waits until the envelope is on screen) -->
 <link rel="preload" as="image" href="Images/close1.png">
 <link rel="preload" as="image" href="Images/open.png">
@@ -157,7 +157,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
 .cover.b-in .hand{opacity:1;transform:none}                     /* triggered by the script after the mantra fades out */
 .title{position:absolute;left:0;right:0;top:68%;translate:0 -50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;padding:0 8%}
 .hd{margin:0;font:600 clamp(.95rem,min(5cqw,3.4cqh),1.35rem)/1.3 var(--serif);letter-spacing:.08em}
-.names{margin:0;font:400 clamp(1.7rem,min(12.5cqw,9.4cqh),3.6rem)/1.3 var(--hindi-names);color:var(--maroon-700)}
+.names{margin:0;font:400 clamp(1.7rem,min(12.5cqw,9.4cqh),3.6rem)/1.3 'Fleur De Leah', cursive;color(--maroon-700)}
 .names .amp{display:block;font-size:.5em;color:var(--pink);line-height:1.15;
   /* "&" nudge: the script font's tall V capital makes the gap below "&" look smaller than the gap above it;
      lifting "&" slightly evens them out. Increase to move "&" up, decrease to move it down. */
@@ -397,7 +397,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
         </div>
         <div class="title">
           <!-- <p class="hd" id="hd">Wedding Invitation<br>Of</p> -->
-          <p class="names" lang="hi"><span class="nm nm1">Vigneshwar</span><span class="nm nm2 amp">weds</span><span class="nm nm3">Snigdha</span></p>
+          <p class="names"><span class="nm nm1">Vigneshwar</span><span class="nm nm2 amp">weds</span><span class="nm nm3">Snigdha</span></p>
         </div>
       </div>
     </section>
