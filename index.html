@@ -6,7 +6,7 @@
 <title>Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Devanagari:wght@500;600&family=Amita:wght@400;700&display=swap" rel="stylesheet" id="gfonts" media="print" onload="this.media='all'">   <!-- loads without blocking the first paint -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Devanagari:wght@500;600&family=Amita:wght@400;700&family=Kavivanar&display=swap" rel="stylesheet" id="gfonts" media="print" onload="this.media='all'">   <!-- loads without blocking the first paint -->
 <!-- Start downloading the envelope pictures straight away (everything else waits until the envelope is on screen) -->
 <link rel="preload" as="image" href="Images/close1.png">
 <link rel="preload" as="image" href="Images/open.png">
@@ -136,7 +136,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
 /* Om icon: sits above the mantra and fades in/out with it (scene A) */
 .om{opacity:0;transition:opacity 1.1s ease}
 .om img{display:block;height:clamp(52px,13cqh,104px);width:auto}
-.shloka{margin:1.4rem 0 0;font:300 clamp(.9rem,min(5cqw,3.6cqh),1.3rem)/1.9 var(--deva);color:var(--ink)}
+.shloka{margin:1.4rem 0 0;font:600 clamp(.45rem, min(2.5cqw, 1.8cqh), .65rem)/1.9 kavivanar, var(--deva);color:var(--ink)}
 .shloka span{display:block;opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease}
 .cover.go .om{opacity:1;transition-delay:.3s}
 .cover.go .l1{opacity:1;transform:none;transition-delay:1s}
@@ -196,7 +196,7 @@ body:not(.loading) .loader{opacity:0;visibility:hidden}
 .blk.so{padding-bottom:52px}
 .blk .dt{opacity:0;transform:translateY(10px);transition:opacity .9s calc(var(--i,0)*.2s),transform .9s calc(var(--i,0)*.2s)}
 .blk.in .dt{opacity:1;transform:none}
-.gn{font:300 clamp(1rem,4.4vw,1.15rem) var(--deva);color:var(--maroon-700);margin-bottom:.9rem!important}
+.gn{font:600 clamp(0.5rem, 2.2vw, 0.575rem) kavivanar, var(--deva);color:var(--maroon-700);margin-bottom:.9rem!important}
 .inv{font:500 clamp(.98rem,4.3vw,1.15rem)/1.5 var(--serif);margin-bottom:.5rem!important}
 .nmx{font:400 clamp(2.3rem,11.5vw,3.1rem)/1.15 var(--script);color:var(--maroon-700)}
 .par{font:italic 500 clamp(.9rem,3.8vw,1rem)/1.4 var(--serif);margin:.1rem 0 .5rem!important}
